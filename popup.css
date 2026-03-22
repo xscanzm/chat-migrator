@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  width: 320px;
+  min-height: 280px;
+  background:
+    radial-gradient(circle at top right, rgba(77, 132, 186, 0.18), transparent 36%),
+    linear-gradient(180deg, #f7fafc 0%, #edf3f8 100%);
+  font-family: "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  color: #18314a;
+}
+
+.popup-shell {
+  padding: 22px 20px;
+  text-align: center;
+}
+
+.popup-logo {
+  width: 66px;
+  height: 66px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(24, 53, 87, 0.14);
+}
+
+.popup-eyebrow {
+  margin: 12px 0 0;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #4d7ead;
+}
+
+h1 {
+  margin: 8px 0 0;
+  font-size: 22px;
+}
+
+.popup-desc,
+.popup-tip {
+  margin: 12px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #607488;
+}
+
+.popup-btn {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 18px;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #1f5687, #163a5d);
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}

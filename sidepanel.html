@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>皮皮未来 · AI 对话迁移助手</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div class="hero-brand">
+        <img class="hero-logo" src="logo.png" alt="皮皮未来 Logo">
+        <div class="hero-copy">
+          <p class="eyebrow">皮皮未来</p>
+          <h1>AI 对话迁移助手</h1>
+          <p class="hero-desc">把 Kimi、豆包、DeepSeek、智谱清言和千问对话整理成可沉淀的 Markdown / CSV 资料。</p>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <span class="meta-chip">作者：周一</span>
+        <span class="meta-chip" id="format-chip">默认导出：Markdown</span>
+      </div>
+    </header>
+
+    <section class="card status-card">
+      <div class="status-main">
+        <span class="status-dot" id="status-dot"></span>
+        <div>
+          <p class="status-label">当前状态</p>
+          <p class="status-text" id="status-text">正在识别当前页面…</p>
+        </div>
+      </div>
+      <button class="ghost-btn" id="refresh-btn" type="button">刷新列表</button>
+    </section>
+
+    <section class="card folder-card">
+      <div>
+        <p class="section-title">保存位置</p>
+        <p class="folder-text" id="folder-text">未选择文件夹。导出时将优先请求选择保存文件夹。</p>
+      </div>
+      <button class="ghost-btn" id="folder-btn" type="button">选择文件夹</button>
+    </section>
+
+    <section class="card list-card">
+      <div class="section-head">
+        <div>
+          <p class="section-title">历史会话</p>
+          <p class="section-subtitle" id="selection-text">已选 0 条</p>
+        </div>
+        <div class="inline-actions">
+          <button class="mini-btn" id="select-all-btn" type="button">全选</button>
+          <button class="mini-btn" id="clear-btn" type="button">取消全选</button>
+        </div>
+      </div>
+
+      <div class="conversation-list" id="conversation-list">
+        <div class="empty-state">
+          <p class="empty-title">正在读取历史会话…</p>
+          <p class="empty-desc">请先打开 Kimi、豆包、DeepSeek、智谱清言或千问的历史对话页面。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card action-card">
+      <div class="mode-section">
+        <p class="section-title">导出内容</p>
+        <div class="mode-options">
+          <label class="mode-option">
+            <input type="radio" name="export-mode" value="full" checked>
+            <span class="mode-copy">
+              <span class="mode-title">完整对话</span>
+              <span class="mode-desc">保留用户提问和 AI 回答，按会话分别导出。</span>
+            </span>
+          </label>
+          <label class="mode-option">
+            <input type="radio" name="export-mode" value="questions-only">
+            <span class="mode-copy">
+              <span class="mode-title">只导出我的提问</span>
+              <span class="mode-desc">仅保留用户提问，并将本次勾选会话合并为一个文件。</span>
+            </span>
+          </label>
+        </div>
+      </div>
+      <div class="export-actions">
+        <button class="primary-btn" id="export-md-btn" type="button">导出为 Markdown</button>
+        <button class="secondary-btn" id="export-csv-btn" type="button">导出为 CSV</button>
+      </div>
+      <p class="progress-text" id="progress-text">等待开始</p>
+      <ul class="result-list" id="result-list"></ul>
+    </section>
+  </div>
+
+  <template id="conversation-item-template">
+    <label class="conversation-item">
+      <input class="conversation-checkbox" type="checkbox">
+      <span class="conversation-copy">
+        <span class="conversation-title"></span>
+        <span class="conversation-meta"></span>
+      </span>
+    </label>
+  </template>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
