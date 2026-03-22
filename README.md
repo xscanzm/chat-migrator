@@ -26,6 +26,12 @@
 
 ## 使用方式
 
+## 下载安装
+
+小白用户建议直接前往 GitHub Releases 下载 Windows 安装向导：
+
+- [Releases 下载页](https://github.com/xscanzm/chat-migrator/releases)
+
 ### 方式一：直接加载扩展
 
 1. 打开 Chrome 或 Edge
